@@ -1,0 +1,16 @@
+<svg width="48" height="48" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shield -->
+  <path d="M64 16 L32 28 L32 64 Q32 88 64 112 Q96 88 96 64 L96 28 Z" 
+        fill="url(#grad)" stroke="#fff" stroke-width="4"/>
+  
+  <!-- Block symbol -->
+  <circle cx="64" cy="64" r="24" fill="none" stroke="#ef4444" stroke-width="6"/>
+  <line x1="46" y1="46" x2="82" y2="82" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+</svg>

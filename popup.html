@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlockSite Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛡️ BlockSite Pro</h1>
+      <p class="subtitle">Manage your blocked websites</p>
+    </header>
+
+    <!-- Add New Site Form -->
+    <div class="add-site-card">
+      <h2>Add Website to Block</h2>
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="websiteInput" 
+          placeholder="example.com" 
+          class="website-input"
+        >
+        <button id="addBtn" class="btn btn-primary">
+          <span>Add</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 3V13M3 8H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Blocked Sites List -->
+    <div class="sites-section">
+      <div class="section-header">
+        <h2>Blocked Websites</h2>
+        <span id="siteCount" class="count-badge">0</span>
+      </div>
+      <div id="sitesList" class="sites-list">
+        <!-- Sites will be dynamically added here -->
+      </div>
+      <div id="emptyState" class="empty-state">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+          <path d="M15 15L33 33M33 15L15 33" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <p>No blocked websites yet</p>
+        <span>Add a website above to get started</span>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button id="exportBtn" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M8 2V10M8 10L5 7M8 10L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 11V13C2 13.5523 2.44772 14 3 14H13C13.5523 14 14 13.5523 14 13V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Export
+      </button>
+      <button id="importBtn" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M8 10V2M8 2L5 5M8 2L11 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 11V13C2 13.5523 2.44772 14 3 14H13C13.5523 14 14 13.5523 14 13V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Import
+      </button>
+      <input type="file" id="fileInput" accept=".json" style="display: none;">
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
